@@ -1,7 +1,5 @@
 <div align="center">
 
-# Afonso
-
 ### Cybersecurity Student | Offensive Security & Red Teaming
 
 Building a foundation in offensive security through hands-on labs, CTFs and Python tooling, and documenting the process in public.
