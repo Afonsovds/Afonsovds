@@ -1,8 +1,10 @@
 <div align="center">
 
-# Hey, I'm Afonso 👋
+# Afonso
 
-**Cybersecurity Student · Aspiring Red Teamer**
+### Cybersecurity Student | Offensive Security & Red Teaming
+
+Building a foundation in offensive security through hands-on labs, CTFs and Python tooling, and documenting the process in public.
 
 ![Focus](https://img.shields.io/badge/Focus-Offensive%20Security-red?style=for-the-badge)
 ![Path](https://img.shields.io/badge/Path-Red%20Teaming-black?style=for-the-badge)
@@ -12,10 +14,9 @@
 
 ---
 
-## 🔐 About me
+## 🔐 About
 
-I'm a cybersecurity student focused on offensive security and red teaming.
-I document what I learn in public: notes, scripts and CTF writeups.
+I'm a cybersecurity student working towards a career in red teaming. My study covers networking, Linux and Windows, Active Directory and web application security, and I share notes, scripts and CTF writeups as I go.
 
 ## 🧰 Tech & Skills
 
@@ -28,7 +29,7 @@ I document what I learn in public: notes, scripts and CTF writeups.
 
 **Areas:** Networking (TCP/IP, ports, services) · Active Directory · Web security (OWASP) · Python automation · Java
 
-## 📚 Open Source / Portfolio
+## 📚 Portfolio
 
 | Area | What's inside | Repo |
 |---|---|---|
@@ -42,28 +43,3 @@ I document what I learn in public: notes, scripts and CTF writeups.
 - Improving Python automation for security tasks
 - Learning penetration testing fundamentals
 - Practicing real-world CTF scenarios
-
-## 🗺️ Roadmap
-
-- [x] Networking, Linux and Windows fundamentals
-- [ ] Active Directory attack paths
-- [ ] Web app pentesting (OWASP / PortSwigger labs)
-- [ ] Publish more writeups
-- [ ] Entry-level certification (e.g. eJPT / PNPT)
-
-## 📊 GitHub stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Afonsovds&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Afonsovds&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-*"The more I learn, the more I realize how much I don't know."*
-
-</div>
